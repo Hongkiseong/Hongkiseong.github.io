@@ -5,7 +5,7 @@ layout: posts
 author_profile: true
 ---
 
-Education
+## Education
 - *August 2021 ~ Present*<br>
    AI Graduate School, Chung-Ang University (advised by Prof. [Eunwoo Kim](https://ai-robotics-lab.github.io/members/professor/))<br>
 - *March 2016 ~ February 2021*<br>
@@ -13,14 +13,14 @@ Education
    
 ___
 
-Research Interests
+## Research Interests
 - Continual Learning<br>
 - Machine Unlearning<br>
 - Personalization<br>
 
 ___
 
-Teaching Assistant
+## Teaching Assistant
 - Machine Learning<br>
   *Spring 2025*<br>
 - Machine Learning<br>
@@ -32,7 +32,7 @@ Teaching Assistant
 
 ___
 
-Academic Services
+## Academic Services
 - Conference Reviewer: CVPR, ICCV
 - Journal Reviewer: Neural Networks, Neurocomputing, Scientific Reports
 
