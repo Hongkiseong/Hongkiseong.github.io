@@ -10,7 +10,7 @@ title: ''
 ___
 [Don't Spill the Tea: Preventing Personalization Spillover in Multi-Owner Vision-Language Models](https://arxiv.org/abs/2612.06753)<br>
 Kiseong Hong, Hayun Lee, and Eunwoo Kim<br>
-*arXiv:2612.06753*, Dec. 2026 (under review). 
+*arXiv:2612.06753*, Dec. 2026. (under review)
 
 Complexity-Aware Slow-Fast Adaptation for Continual Learning<br>
 Hayun Lee, Kiseong Hong, and Eunwoo Kim (under review)
