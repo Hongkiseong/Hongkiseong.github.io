@@ -13,20 +13,14 @@ Education
    
 ___
 
-Research interests
+Research Interests
 - Continual Learning<br>
 - Machine Unlearning<br>
 - Personalization<br>
 
 ___
 
-Programming skills
-- Proficient with: Python, C, JAVA<br>
-- Familiar with: *Python*, *Pytorch*<br>
-
-___
-
-Teaching assistant
+Teaching Assistant
 - Machine Learning<br>
   *Spring 2025*<br>
 - Machine Learning<br>
@@ -35,3 +29,10 @@ Teaching assistant
   *Spring 2023*<br>
 - Discrete mathematics<br>
   *Fall 2022*
+
+___
+
+Academic Services
+- Conference Reviewer: CVPR, ICCV
+- Journal Reviewer: Neural Networks, Neurocomputing, Scientific Reports
+
