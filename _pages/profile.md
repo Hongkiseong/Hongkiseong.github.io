@@ -3,6 +3,7 @@ permalink: /profile/
 classes: wide  
 layout: posts
 author_profile: true
+title: ""
 ---
 
 ## Education
