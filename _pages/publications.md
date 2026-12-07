@@ -63,10 +63,10 @@ Kiseong Hong, Changseong Kim, and Eunwoo Kim<br>
 
 ## Patents
 ___
-Learning Method for Determining Resource Allocation Ratio of Continual Learning Model and Apparatus Performing the Same<br>
+1. Learning Method for Determining Resource Allocation Ratio of Continual Learning Model and Apparatus Performing the Same<br>
 Republic of Korea, Patent Application No. 10-2025-0032283 (Pending).
 
-Structure-Preserving Unlearning System and Method<br>
+2. Structure-Preserving Unlearning System and Method<br>
 Republic of Korea, Patent Application No. 10-2026-0240281 (Pending).
 
 
