@@ -6,6 +6,15 @@ author_profile: true
 title: ''
 ---
 
+## Preprints
+[Don't Spill the Tea: Preventing Personalization Spillover in Multi-Owner Vision-Language Models](https://arxiv.org/abs/2612.06753)<br>
+Kiseong Hong, Hayun Lee, and Eunwoo Kim<br>
+*arXiv:2612.06753*, Dec. 2026 (under review). 
+
+Complexity-Aware Slow-Fast Adaptation for Continual Learning<br>
+Hayun Lee, Kiseong Hong, and Eunwoo Kim (under review)
+
+
 ## International Conference
 ___
 [Stake the Points: Structure-Faithful Instance Unlearning](https://openaccess.thecvf.com/content/CVPR2026/html/Hong_Stake_the_Points_Structure-Faithful_Instance_Unlearning_CVPR_2026_paper.html)<br>
@@ -53,8 +62,12 @@ Kiseong Hong, Changseong Kim, and Eunwoo Kim<br>
 
 ## Patents
 ___
-1. Learning Method for Determining Resource Allocation Ratio of Continual Learning Model and Apparatus Performing the Same<br>
+Learning Method for Determining Resource Allocation Ratio of Continual Learning Model and Apparatus Performing the Same<br>
 Republic of Korea, Patent Application No. 10-2025-0032283 (Pending).
+
+Structure-Preserving Unlearning System and Method<br>
+Republic of Korea, Patent Application No. 10-2026-0240281 (Pending).
+
 
 
 
